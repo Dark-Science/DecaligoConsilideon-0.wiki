@@ -2,7 +2,7 @@ Welcome to the Decaligo Consilideon Project 0 wiki!
 
 ```mermaid
 graph TD
-    A[Project: Q3 Software Release] --> B(Initiation)
+    A[Decaligo Consilideon Project 0: Projectile Motion] --> B(Initiation)
     A --> C(Planning)
     A --> D(Execution)
     A --> E(Closing)
