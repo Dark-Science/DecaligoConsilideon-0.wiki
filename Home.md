@@ -1,1 +1,1 @@
-Welcome to the DecaligoConsilideon-0 wiki!
+Welcome to the Decaligo Consilideon Project 0 wiki!
