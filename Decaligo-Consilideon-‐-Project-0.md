@@ -2,6 +2,18 @@
 
 ```mermaid
 graph LR
+    A[Start] --> main
+
+    subgraph main
+        direction LR
+        B --> C[decision]
+        C --> D[Option A]
+        C --> E[Option B]
+    end
+
+    E --> F[End];
+    D --> F;
+
     0[Decaligo Consilideon Project 0 WBS: Projectile Motion] --> 0.0(Initiation)
     0.0 --> 0.0.0(Theory Introduction)
     0.0 ---> 0.0.1([0.0.1 - Draft Abstract])
