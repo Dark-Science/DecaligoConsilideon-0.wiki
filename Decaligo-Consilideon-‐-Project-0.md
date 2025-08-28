@@ -8,7 +8,6 @@ graph LR
         direction TB
         B --> C[decision]
         C --> D[Option A]
-        C --> E[Option B]
     end
 
     E --> F[End];
