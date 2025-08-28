@@ -5,7 +5,7 @@ graph LR
     A[Start] --> main
 
     subgraph main
-        direction LR
+        direction TB
         B --> C[decision]
         C --> D[Option A]
         C --> E[Option B]
