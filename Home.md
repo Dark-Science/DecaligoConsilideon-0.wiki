@@ -7,7 +7,8 @@ graph TD
     A --> D(Execution)
     A --> E(Closing)
 
-    B --> B1[Define Project Scope]
+    B --> B0[Define Project Scope]
+    B --> B1[ha]
     B --> B2[Assemble Team]
     B --> B3[Secure Resources]
 
