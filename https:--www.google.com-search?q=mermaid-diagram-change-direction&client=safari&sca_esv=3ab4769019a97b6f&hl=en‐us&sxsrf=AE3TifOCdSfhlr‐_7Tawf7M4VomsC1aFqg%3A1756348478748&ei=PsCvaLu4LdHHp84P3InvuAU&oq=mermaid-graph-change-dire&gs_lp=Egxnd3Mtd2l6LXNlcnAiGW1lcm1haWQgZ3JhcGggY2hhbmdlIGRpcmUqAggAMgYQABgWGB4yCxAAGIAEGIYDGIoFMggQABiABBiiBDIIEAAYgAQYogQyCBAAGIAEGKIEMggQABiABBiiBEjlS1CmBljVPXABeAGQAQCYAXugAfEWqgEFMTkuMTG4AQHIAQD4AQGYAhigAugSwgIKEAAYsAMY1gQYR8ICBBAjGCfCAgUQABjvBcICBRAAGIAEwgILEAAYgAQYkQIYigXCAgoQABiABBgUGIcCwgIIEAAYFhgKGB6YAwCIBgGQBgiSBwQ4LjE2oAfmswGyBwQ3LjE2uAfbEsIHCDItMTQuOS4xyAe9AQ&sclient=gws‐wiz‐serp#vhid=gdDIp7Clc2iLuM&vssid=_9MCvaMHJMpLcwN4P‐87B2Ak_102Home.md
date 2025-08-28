@@ -1,4 +1,4 @@
-# **Decaligo Consilideon:** Project 0 *WBS*
+# <u>Decaligo Consilideon:</u> Project 0 *WBS*
 
 ```mermaid
 graph LR
