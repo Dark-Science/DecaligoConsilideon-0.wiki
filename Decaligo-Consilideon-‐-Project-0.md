@@ -1,7 +1,7 @@
 # <u>Decaligo Consilideon:</u> Project 0 *WBS*
 
 ```mermaid
-graph TB
+graph LR
     0[<h1>Decaligo Consilideon Project 0 WBS: Projectile Motion</h1>] --> 0.0(<h2><b>0.0</b> - Initiation</h2>)
     0.0 --> 0.0.0(Theory Introduction)
     0.0 ---> 0.0.1([<b>0.0.1</b> - Draft Abstract])
@@ -23,7 +23,7 @@ graph TB
 
     %% Trajectory Mapping
     0 --> 0.1(<h2><b>0.1</b> - Trajectory Mapping</h>)
-    0.1 ---> 0.1.0(Complete Ini. Trial 1)
+    0.1 --> 0.1.0(Complete Ini. Trial 1)
     0.1 --> 0.1.1(Review Lift & Drag)
     0.1 ---> 0.1.2(Informal Analysis)
     0.1 ----> 0.1.3(Formal Analysis)
@@ -58,4 +58,21 @@ graph TB
     0.3.3 ----> 0.5
     
     %% Documentation
-    0 -----> 0.6(Documentation)
+    0 --> 0.6(<h2><b>0.6</b> - Documentation</h2>)
+    0.6 --> 0.6.0(Decaligo Consilideon)
+        0.6.0 --> 0.6.0a([Project Proposal])
+        0.6.0 --> 0.6.0b([Feasibility Study])
+        0.6.0 --> 0.6.0c([Requirement Specifications])
+        0.6.0 --> 0.6.0d([Literature Review])
+    0.6 --> 0.6.1(Repository)
+        0.6.1 --> 0.6.1a([Create repository])
+        0.6.1 --> 0.6.1b([Upload WBS])
+        0.6.1 --> 0.6.1c([Setup Command Center])
+    0.6 ----> 0.6.2(Formal Analysis)
+    0.6 ----> 0.6.3(Project Report)
+    
+    %% Prototype
+    0 -----> 0.7(<h2><b>0.7</b> - Prototype</h2>)
+    
+    %% Presentation
+    0 ---------> 0.8(<h2><b>0.8</b> - Presentation</h2>)
