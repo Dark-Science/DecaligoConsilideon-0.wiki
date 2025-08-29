@@ -1,29 +1,25 @@
 # <u>Decaligo Consilideon:</u> Project 0 *WBS*
 
+# <u>Decaligo Consilideon:</u> Project 0 *WBS*
+
 ```mermaid
 graph LR
-    A[Start] --> main
-
-    subgraph main
-        direction TB
-        B --> C[decision]
-        C --> D[Option A]
-    end
-
-    E --> F[End];
-    D --> F;
-
-    0[Decaligo Consilideon Project 0 WBS: Projectile Motion] --> 0.0(Initiation)
+    0[<h1>Decaligo Consilideon Project 0 WBS: Projectile Motion</h1>] --> 0.0(<h2>Initiation</h2>)
     0.0 --> 0.0.0(Theory Introduction)
-    0.0 ---> 0.0.1([0.0.1 - Draft Abstract])
-    0.0 --> 0.0.2([0.0.2 - Define Systems & Properties])
+    0.0 ---> 0.0.1([<b>0.0.1</b> - Draft Abstract])
+    0.0 --> 0.0.2([<b>0.0.2</b> - Define Systems & Properties])
+    style 0.0.1 fill:#FFD9BE
 
     %% Theory Introduction
-    0.0.0 --> 0.0.0a([0.0.0a - Problem Statement])
-    0.0.0 --> 0.0.0b([0.0.0b - Ini. Trial 0])
-    0.0.0 --> 0.0.0c([0.0.0c - Ini. Trial 1])
+    0.0.0 --> 0.0.0a([<b>0.0.0a</b> - Problem Statement])
+    0.0.0 --> 0.0.0b([<b>0.0.0b</b> - Ini. Trial 0])
     0.1.0 ---> 0.0.0c
-    0.0.0 ---> 0.0.0d([0.0.0d - Ini. Trial 2])
+    0.0.0 ----> 0.0.0d([<b>0.0.0d</b> - Ini. Trial 2])
+    0.0.0 --> 0.0.0c([<b>0.0.0c</b> - Ini. Trial 1])
+    style 0.0.0a fill:#C2FFF0
+    style 0.0.0b fill:#C2FFF0
+    style 0.0.0c fill:#FFD9BE
+    style 0.0.0d fill:#FFD9BE
 
     %% Trajectory Mapping
     0 --> 0.1(Trajectory Mapping)
@@ -31,6 +27,7 @@ graph LR
     0.1 --> 0.1.1(Review Lift & Drag)
     0.1 --> 0.1.2(Informal Analysis)
     0.1 --> 0.1.3(Formal Analysis)
+    style 0.1.0 fill:#FFD9BE
     
     %% Projectile Body
     0 --> 0.2(Projectile Body Design)
