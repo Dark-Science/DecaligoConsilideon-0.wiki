@@ -1,46 +1,61 @@
 # <u>Decaligo Consilideon:</u> Project 0 *WBS*
 
 ```mermaid
-graph LR
-    0[<h1>Decaligo Consilideon Project 0 WBS: Projectile Motion</h1>] --> 0.0(<h2>Initiation</h2>)
+graph TB
+    0[<h1>Decaligo Consilideon Project 0 WBS: Projectile Motion</h1>] --> 0.0(<h2><b>0.0</b> - Initiation</h2>)
     0.0 --> 0.0.0(Theory Introduction)
     0.0 ---> 0.0.1([<b>0.0.1</b> - Draft Abstract])
     0.0 --> 0.0.2([<b>0.0.2</b> - Define Systems & Properties])
-    style 0.0.1 fill:#FFD9BE
+    style 0.0.1 fill:#FFD9BE, color:#000000
 
     %% Theory Introduction
     0.0.0 --> 0.0.0a([<b>0.0.0a</b> - Problem Statement])
+    0.0.0 ----> 0.0.0d([<b>0.0.0d</b> - Ini. Trial 2])
     0.0.0 --> 0.0.0b([<b>0.0.0b</b> - Ini. Trial 0])
     0.1.0 ---> 0.0.0c
-    0.0.0 ----> 0.0.0d([<b>0.0.0d</b> - Ini. Trial 2])
     0.0.0 --> 0.0.0c([<b>0.0.0c</b> - Ini. Trial 1])
+    0.0.0b --> 0.0.0c
+    0.0.0c --> 0.0.0d
     style 0.0.0a fill:#C2FFF0, color:#000000
     style 0.0.0b fill:#C2FFF0, color:#000000
     style 0.0.0c fill:#FFD9BE, color:#000000
     style 0.0.0d fill:#FFD9BE, color:#000000
 
     %% Trajectory Mapping
-    0 --> 0.1(Trajectory Mapping)
+    0 --> 0.1(<h2><b>0.1</b> - Trajectory Mapping</h>)
     0.1 ---> 0.1.0(Complete Ini. Trial 1)
     0.1 --> 0.1.1(Review Lift & Drag)
-    0.1 --> 0.1.2(Informal Analysis)
-    0.1 --> 0.1.3(Formal Analysis)
+    0.1 ---> 0.1.2(Informal Analysis)
+    0.1 ----> 0.1.3(Formal Analysis)
     style 0.1.0 fill:#FFD9BE, color:#000000
     
     %% Projectile Body
-    0 --> 0.2(Projectile Body Design)
+    0 --> 0.2(<h2><b>0.2</b> - Projectile Body Design</h2>)
     0.2 --> 0.2.0(Review Fluid Mechanics)
     0.2 --> 0.2.1(Review Aerodynamic Bodies)
-    0.2 --> 0.2.2(Informal Analysis)
-    0.2 --> 0.2.3(Formal Analysis)
+    0.2 ---> 0.2.2(Informal Analysis)
+    0.2 ----> 0.2.3(Formal Analysis)
     
     %% Launcher Apparatus
-    0 --> 0.3(Launcher Design)
+    0 --> 0.3(<h2><b>0.3</b> - Launcher Design</h>)
     0.3 --> 0.3.0a(Review Work-Energy)
     0.3 --> 0.3.0b(Review Impulse-Momentum)
     0.3 --> 0.3.1(Review Launch Actuators)
-    0.3 --> 0.3.2(Informal Analysis)
-    0.3 --> 0.3.3(Formal Analysis)
+    0.3 ---> 0.3.2(Informal Analysis)
+    0.3 ----> 0.3.3(Formal Analysis)
+    0.3.0a --> 0.0.0d
     
     %% CAD
-    0 ----> 0.4(CAD)
+    0 ----> 0.4(<h2><b>0.4</b> - CAD</h>)
+    0.1.2 ----> 0.4
+    0.2.2 ----> 0.4
+    0.3.2 ----> 0.4
+    
+    %% Control System
+    0 -----> 0.5(<h2><b>0.5</b> - Control System</h2>)
+    0.1.3 ----> 0.5
+    0.2.3 ----> 0.5
+    0.3.3 ----> 0.5
+    
+    %% Documentation
+    0 -----> 0.6(Documentation)
