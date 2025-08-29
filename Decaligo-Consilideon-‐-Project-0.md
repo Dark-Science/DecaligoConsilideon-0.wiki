@@ -1,9 +1,7 @@
 # <u>Decaligo Consilideon:</u> Project 0 *WBS*
 
-# <u>Decaligo Consilideon:</u> Project 0 *WBS*
-
 ```mermaid
-graph TB
+graph LR
     0[<h1>Decaligo Consilideon Project 0 WBS: Projectile Motion</h1>] --> 0.0(<h2>Initiation</h2>)
     0.0 --> 0.0.0(Theory Introduction)
     0.0 ---> 0.0.1([<b>0.0.1</b> - Draft Abstract])
@@ -16,10 +14,10 @@ graph TB
     0.1.0 ---> 0.0.0c
     0.0.0 ----> 0.0.0d([<b>0.0.0d</b> - Ini. Trial 2])
     0.0.0 --> 0.0.0c([<b>0.0.0c</b> - Ini. Trial 1])
-    style 0.0.0a fill:#C2FFF0
-    style 0.0.0b fill:#C2FFF0
-    style 0.0.0c fill:#FFD9BE
-    style 0.0.0d fill:#FFD9BE
+    style 0.0.0a fill:#C2FFF0, color:#000000
+    style 0.0.0b fill:#C2FFF0, color:#000000
+    style 0.0.0c fill:#FFD9BE, color:#000000
+    style 0.0.0d fill:#FFD9BE, color:#000000
 
     %% Trajectory Mapping
     0 --> 0.1(Trajectory Mapping)
@@ -27,7 +25,7 @@ graph TB
     0.1 --> 0.1.1(Review Lift & Drag)
     0.1 --> 0.1.2(Informal Analysis)
     0.1 --> 0.1.3(Formal Analysis)
-    style 0.1.0 fill:#FFD9BE
+    style 0.1.0 fill:#FFD9BE, color:#000000
     
     %% Projectile Body
     0 --> 0.2(Projectile Body Design)
