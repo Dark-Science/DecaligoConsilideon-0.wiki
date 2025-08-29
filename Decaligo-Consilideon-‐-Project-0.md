@@ -1,7 +1,7 @@
 # <u>Decaligo Consilideon:</u> Project 0 *WBS*
 
 ```mermaid
-graph TB
+graph LR
     0[<h1>Decaligo Consilideon Project 0 WBS: Projectile Motion</h1>] --> 0.0(<h2><b>0.0</b> - Initiation</h2>)
     0.0 --> 0.0.0(Theory Introduction)
     0.0 ---> 0.0.1([<b>0.0.1</b> - Draft Abstract])
