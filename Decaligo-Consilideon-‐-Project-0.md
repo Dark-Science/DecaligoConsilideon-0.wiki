@@ -1,4 +1,7 @@
-# <u>Decaligo Consilideon:</u> Project 0 *WBS*
+# <u>Decaligo Consilideon:</u> Project 0
+## Modeling Projectile Motion
+<p> Welcome to the first project of the "Decaligo Consilideon" engineering journal: a technical informal catalogue for the "Dark Science" guild.
+</p>
 
 ```mermaid
 graph LR
@@ -6,7 +9,8 @@ graph LR
     0.0 --> 0.0.0(Theory Introduction)
     0.0 ---> 0.0.1([<b>0.0.1</b> - Draft Abstract])
     0.0 --> 0.0.2([<b>0.0.2</b> - Define Systems & Properties])
-    style 0.0.1 fill:#FFD9BE, color:#000000
+    style 0.0.1 fill:#C2FFF0, color:#000000
+    style 0.0.2 fill:#C2FFF0, color:#000000
 
     %% Theory Introduction
     0.0.0 --> 0.0.0a([<b>0.0.0a</b> - Problem Statement])
@@ -38,12 +42,26 @@ graph LR
     
     %% Launcher Apparatus
     0 --> 0.3(<h2><b>0.3</b> - Launcher Design</h>)
-    0.3 --> 0.3.0a(Review Work-Energy)
-    0.3 --> 0.3.0b(Review Impulse-Momentum)
+    0.3 --> 0.3.0a(<b>0.3.0a</b> - Review Work-Energy)
+    0.3 --> 0.3.0b(<b>0.3.0b</b> - Review Impulse-Momentum)
     0.3 --> 0.3.1(Review Launch Actuators)
+        0.3.1 --> 0.3.1a([<b>0.3.1a</b> - Thrust Plate])
+        0.3.1 --> 0.3.1b([<b>0.3.1b</b> - Guide Rail])
+        0.3.1 --> 0.3.1c([<b>0.3.1c</b> - Friction])
+        0.3.1 --> 0.3.1d([<b>0.3.1d</b> - Power Sources])
+        0.3.1 --> 0.3.1e([<b>0.3.1e</b> - Launching Motion])
+        0.3.1 --> 0.3.1f([<b>0.3.1f</b> - Initial Drag])
     0.3 ---> 0.3.2(Informal Analysis)
     0.3 ----> 0.3.3(Formal Analysis)
     0.3.0a --> 0.0.0d
+    style 0.3.0a fill:#FFD9BE, color:#000000
+    style 0.3.0b fill:#FFD9BE, color:#000000
+    style 0.3.1a fill:#FFD9BE, color:#000000
+    style 0.3.1b fill:#FFD9BE, color:#000000
+    style 0.3.1c fill:#FFD9BE, color:#000000
+    style 0.3.1d fill:#FFD9BE, color:#000000
+    style 0.3.1e fill:#FFD9BE, color:#000000
+    style 0.3.1f fill:#FFD9BE, color:#000000
     
     %% CAD
     0 ----> 0.4(<h2><b>0.4</b> - CAD</h>)
