@@ -38,7 +38,7 @@ graph LR
     0.2 --> 0.2.0(Review Fluid Mechanics)
     0.2 --> 0.2.1(Review Aerodynamic Bodies)
     0.2 ---> 0.2.2(Informal Analysis)
-    0.2 ----> 0.2.3(Formal Analysis)
+    0.2 -----> 0.2.3(Formal Analysis)
     
     %% Launcher Apparatus
     0 --> 0.3(<h2><b>0.3</b> - Launcher Design</h>)
@@ -46,13 +46,18 @@ graph LR
     0.3 --> 0.3.0b(<b>0.3.0b</b> - Review Impulse-Momentum)
     0.3 --> 0.3.1(Review Launch Actuators)
         0.3.1 --> 0.3.1a([<b>0.3.1a</b> - Thrust Plate])
+            0.3.1a --> 0.3.1a.0{{Force/Area}}
+            0.3.1a --> 0.3.1a.1{{<b>0.3.0a</b>}}
         0.3.1 --> 0.3.1b([<b>0.3.1b</b> - Guide Rail])
+            0.3.1b --> 0.3.1b.0{{Review Angular Dynamics}}
+            0.3.1a --> 0.3.1b.0
         0.3.1 --> 0.3.1c([<b>0.3.1c</b> - Friction])
         0.3.1 --> 0.3.1d([<b>0.3.1d</b> - Power Sources])
         0.3.1 --> 0.3.1e([<b>0.3.1e</b> - Launching Motion])
         0.3.1 --> 0.3.1f([<b>0.3.1f</b> - Initial Drag])
+    0.3 ---> 0.3.4([<b>0.3.4</b> - Launch Module Design Specifications])
     0.3 ---> 0.3.2(Informal Analysis)
-    0.3 ----> 0.3.3(Formal Analysis)
+    0.3 -----> 0.3.3(Formal Analysis)
     0.3.0a --> 0.0.0d
     style 0.3.0a fill:#FFD9BE, color:#000000
     style 0.3.0b fill:#FFD9BE, color:#000000
@@ -62,6 +67,7 @@ graph LR
     style 0.3.1d fill:#FFD9BE, color:#000000
     style 0.3.1e fill:#FFD9BE, color:#000000
     style 0.3.1f fill:#FFD9BE, color:#000000
+    style 0.3.4 fill:#FFD9BE, color:#000000
     
     %% CAD
     0 ----> 0.4(<h2><b>0.4</b> - CAD</h>)
@@ -86,7 +92,7 @@ graph LR
         0.6.1 --> 0.6.1a([Create repository])
         0.6.1 --> 0.6.1b([Upload WBS])
         0.6.1 --> 0.6.1c([Setup Command Center])
-    0.6 ----> 0.6.2(Formal Analysis)
+    0.6 -----> 0.6.2(Formal Analysis)
     0.6 ----> 0.6.3(Project Report)
     
     %% Prototype
