@@ -39,8 +39,8 @@ graph LR
     0.2 --> 0.2.1{{<b>0.2.1</b> - Review Aerodynamic Bodies}}
     0.2 ---> 0.2.2(Informal Analysis)
     0.2 -----> 0.2.3(Formal Analysis)
-    style 0.2.0 fill:#C2FFF0, color:#000000
-    style 0.2.1 fill:#C2FFF0, color:#000000
+    style 0.2.0 fill:#FFD9BE, color:#000000
+    style 0.2.1 fill:#FFD9BE, color:#000000
     
     %% 0.3 - Launcher Apparatus
     0 --> 0.3(<h2><b>0.3</b> - Launcher Design</h>)
