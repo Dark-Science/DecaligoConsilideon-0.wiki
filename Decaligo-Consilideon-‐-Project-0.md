@@ -1,6 +1,6 @@
 # <u>Decaligo Consilideon:</u> Project 0
 ## Modeling Projectile Motion
-<p> Welcome to the first project of the "Decaligo Consilideon" engineering journal: a technical informal catalogue for the "Dark Science" guild.
+<p> Welcome to the first project of the <strong>"Decaligo Consilideon" engineering journal:</strong> a technical informal database for the "Dark Science" guild.
 </p>
 
 ```mermaid
@@ -71,20 +71,26 @@ graph LR
     style 0.3.1f fill:#FFD9BE, color:#000000
     style 0.3.4 fill:#FFD9BE, color:#000000
     
-    %% T0 - Trial 0
-        0.0.2 ------> T0[<h3><b>T0</b> - Trial 0</h3>]
-        0.1.1 --> T0
-        0.0.0d --> T0
-        0.2.0 -----> T0
-        0.2.1 -----> T0
-    T0 --> T0.0([Simulate Sphere Aerodynamics])
-    T0 --> T0.1([Simulate launcher modules])
+    %% vT0 - Virtual Trial 0
+        0.0.2 ------> vT0[<h3><b>vT0</b> - Virtual Trial 0</h3>]
+        0.1.1 --> vT0
+        0.0.0d --> vT0
+        0.2.0 -----> vT0
+        0.2.1 -----> vT0
+    vT0 --> vT0.0([Simulate Sphere Aerodynamics])
+    vT0 --> vT0.1([Simulate Launcher Modules])
+    vT0.0 --> vT0.2([Trajectory Mapping With Aerodynamics])
+    
+    %% vT1 - Virtual Trial 1
+        vT0 ---> vT1[<h3><b>vT1</b> - Virtual Trial 1</h3>]
+        0.3.0b --> vT1
+    vT1 --> vT1.0([Simulate Targeting System])
     
     %% 0.4 - CAD
-        0 -----> 0.4(<h2><b>0.4</b> - CAD</h>)
-        0.1.2 -----> 0.4
-        0.2.2 -----> 0.4
-        0.3.2 -----> 0.4
+        0 ------> 0.4(<h2><b>0.4</b> - CAD</h>)
+        0.1.2 ------> 0.4
+        0.2.2 ------> 0.4
+        0.3.2 ------> 0.4
     
     %% 0.5 - Control System
     0 -----> 0.5(<h2><b>0.5</b> - Control System</h2>)
@@ -117,4 +123,4 @@ graph LR
     0 -----> 0.7(<h2><b>0.7</b> - Prototype</h2>)
     
     %% 0.8 - Presentation
-    0 ---------> 0.8(<h2><b>0.8</b> - Presentation</h2>)
+    0 ----------> 0.8(<h2><b>0.8</b> - Presentation</h2>)
