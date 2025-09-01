@@ -29,16 +29,16 @@ graph LR
     %%0.0 --> 0.0.0c
     %%0(Complete Ini. Trial 1)
     0.1 ---> 0.1.1{{Review Lift & Drag}}
-    0.1 ---> 0.1.2(Informal Analysis)
-    0.1 -------> 0.1.3(Formal Analysis)
+    0.1 ---> 0.1.2[[Informal Analysis]]
+    0.1 --------> 0.1.3[[Formal Analysis]]
     style 0.1.1 fill:#C2FFF0, color:#000000
     
     %% 0.2 - Projectile Body
     0 --> 0.2(<h2><b>0.2</b> - Projectile Body Design</h2>)
     0.2 --> 0.2.0{{<b>0.2.0</b> - Review Fluid Mechanics}}
     0.2 --> 0.2.1{{<b>0.2.1</b> - Review Aerodynamic Bodies}}
-    0.2 ---> 0.2.2(Informal Analysis)
-    0.2 -----> 0.2.3(Formal Analysis)
+    0.2 ---> 0.2.2[[Informal Analysis]]
+    0.2 -----> 0.2.3[[Formal Analysis]]
     style 0.2.0 fill:#FFD9BE, color:#000000
     style 0.2.1 fill:#FFD9BE, color:#000000
     
@@ -58,8 +58,8 @@ graph LR
         0.3.1 --> 0.3.1e([<b>0.3.1e</b> - Launching Motion])
         0.3.1 --> 0.3.1f([<b>0.3.1f</b> - Initial Drag])
     0.3 ---> 0.3.4([<b>0.3.4</b> - Launch Module Design Specifications])
-    0.3 ---> 0.3.2(Informal Analysis)
-    0.3 -----> 0.3.3(Formal Analysis)
+    0.3 ---> 0.3.2[[Informal Analysis]]
+    0.3 -----> 0.3.3[[Formal Analysis]]
     0.3.0a --> 0.0.0d
     style 0.3.0a fill:#C2FFF0, color:#000000
     style 0.3.0b fill:#FFD9BE, color:#000000
@@ -81,10 +81,10 @@ graph LR
     T0 --> T0.1([Simulate launcher modules])
     
     %% 0.4 - CAD
-    0 ----> 0.4(<h2><b>0.4</b> - CAD</h>)
-    0.1.2 ----> 0.4
-    0.2.2 ----> 0.4
-    0.3.2 ----> 0.4
+        0 -----> 0.4(<h2><b>0.4</b> - CAD</h>)
+        0.1.2 -----> 0.4
+        0.2.2 -----> 0.4
+        0.3.2 -----> 0.4
     
     %% 0.5 - Control System
     0 -----> 0.5(<h2><b>0.5</b> - Control System</h2>)
@@ -94,18 +94,24 @@ graph LR
     
     %% 0.6 - Documentation
     0 --> 0.6(<h2><b>0.6</b> - Documentation</h2>)
-    0.6 --> 0.6.0(Decaligo Consilideon)
+    0.6 --> 0.6.0[(Decaligo Consilideon)]
         0.6.0 --> 0.6.0a([Project Proposal])
+            0.6.0a --> 0.6.0a.0[[<b>0.0</b> - Ini.]]
         0.6.0 --> 0.6.0b([Feasibility Study])
         0.6.0 --> 0.6.0c([Requirement Specifications])
         0.6.0 --> 0.6.0d([Literature Review])
-        0.6.0 ---> 0.6.0z[Informal Analysis]
+        0.6.0 ---> 0.6.0z[[Informal Analysis]]
     0.6 --> 0.6.1(Repository)
-        0.6.1 --> 0.6.1a([Create repository])
-        0.6.1 --> 0.6.1b([Upload WBS])
-        0.6.1 --> 0.6.1c([Setup Command Center])
-    0.6 -----> 0.6.2(Formal Analysis)
-    0.6 ----> 0.6.3(Project Report)
+        0.6.1 --> 0.6.1a[(GitHub)]
+            0.6.1a --> 0.6.1a.0[(Project Wiki)]
+        0.6.1 --> 0.6.1b([WBS])
+        0.6.1 --> 0.6.1c([Command Center])
+            0.6.1c --> 0.6.1c.0[(Trello)]
+        0.6.1 -->0.6.1d([CAD Directory])
+            0.6.1d -->0.6.1d.0[(<b>0.6.1d.0</b> - Options?)]
+    0.6 ------> 0.6.2[[Formal Analysis]]
+    0.6 ----> 0.6.3[(<h3>PDF Project Report</h3>)]
+    style 0.6.1d.0 fill:#FFD9BE, color:#000000
     
     %% 0.7 - Prototype
     0 -----> 0.7(<h2><b>0.7</b> - Prototype</h2>)
