@@ -28,19 +28,23 @@ graph LR
     0 --> 0.1(<h2><b>0.1</b> - Trajectory Mapping</h>)
     %%0.0 --> 0.0.0c
     %%0(Complete Ini. Trial 1)
-    0.1 ---> 0.1.1{{Review Lift & Drag}}
-    0.1 ---> 0.1.2[[Informal Analysis]]
-    0.1 --------> 0.1.3[[Formal Analysis]]
+    0.1 --> 0.1.1{{<b>0.1.1</b> - Review Lift & Drag}}
+    0.1 ----> 0.1.2[<b>0.1.2</b>  - Informal Analysis for Trajectory]
+    0.1 ----------> 0.1.3[<b>0.1.3</b> - Formal Analysis for Trajectory]
     style 0.1.1 fill:#C2FFF0, color:#000000
+    style 0.1.2 fill:#FFD9BE, color:#000000
+    style 0.1.3 fill:#FFD9BE, color:#000000
     
     %% 0.2 - Projectile Body
     0 --> 0.2(<h2><b>0.2</b> - Projectile Body Design</h2>)
     0.2 --> 0.2.0{{<b>0.2.0</b> - Review Fluid Mechanics}}
     0.2 --> 0.2.1{{<b>0.2.1</b> - Review Aerodynamic Bodies}}
-    0.2 ---> 0.2.2[[Informal Analysis]]
-    0.2 -----> 0.2.3[[Formal Analysis]]
+    0.2 ---> 0.2.2[<b>0.2.2</b> - Informal Analysis for Lift, Drag, & Friction]
+    0.2 -------> 0.2.3[<b>0.2.3</b> - Formal Analysis for Lift, Drag, & Friction]
     style 0.2.0 fill:#FFD9BE, color:#000000
     style 0.2.1 fill:#FFD9BE, color:#000000
+    style 0.2.2 fill:#FFD9BE, color:#000000
+    style 0.2.3 fill:#FFD9BE, color:#000000
     
     %% 0.3 - Launcher Apparatus
     0 --> 0.3(<h2><b>0.3</b> - Launcher Design</h>)
@@ -58,8 +62,8 @@ graph LR
         0.3.1 --> 0.3.1e([<b>0.3.1e</b> - Launching Motion])
         0.3.1 --> 0.3.1f([<b>0.3.1f</b> - Initial Drag])
     0.3 ---> 0.3.4([<b>0.3.4</b> - Launch Module Design Specifications])
-    0.3 ---> 0.3.2[[Informal Analysis]]
-    0.3 -----> 0.3.3[[Formal Analysis]]
+    0.3 ---> 0.3.2[<b>0.3.2</b> - Informal Analysis for Launcher]
+    0.3 -----> 0.3.3[<b>0.3.3</b> - Formal Analysis for Launcher]
     0.3.0a --> 0.0.0d
     style 0.3.0a fill:#C2FFF0, color:#000000
     style 0.3.0b fill:#FFD9BE, color:#000000
@@ -69,9 +73,11 @@ graph LR
     style 0.3.1d fill:#FFD9BE, color:#000000
     style 0.3.1e fill:#FFD9BE, color:#000000
     style 0.3.1f fill:#FFD9BE, color:#000000
+    style 0.3.2 fill:#FFD9BE, color:#000000
+    style 0.3.3 fill:#FFD9BE, color:#000000
     style 0.3.4 fill:#FFD9BE, color:#000000
     
-    %% vT0 - Virtual Trial 0
+    %% vT0 - Virtual Trial 0: Launch & Trajectory of sphere with real time Lift & Drag
         0.0.2 ------> vT0[<h3><b>vT0</b> - Virtual Trial 0</h3>]
         0.1.1 --> vT0
         0.0.0d --> vT0
@@ -81,7 +87,7 @@ graph LR
     vT0 --> vT0.1([Simulate Launcher Modules])
     vT0.0 --> vT0.2([Trajectory Mapping With Aerodynamics])
     
-    %% vT1 - Virtual Trial 1
+    %% vT1 - Virtual Trial 1: Simulating the collision point time and location
         vT0 ---> vT1[<h3><b>vT1</b> - Virtual Trial 1</h3>]
         0.3.0b --> vT1
     vT1 --> vT1.0([Simulate Targeting System])
@@ -93,10 +99,10 @@ graph LR
         0.3.2 ------> 0.4
     
     %% 0.5 - Control System
-    0 -----> 0.5(<h2><b>0.5</b> - Control System</h2>)
-    0.1.3 ----> 0.5
-    0.2.3 ----> 0.5
-    0.3.3 ----> 0.5
+        0 ----> 0.5(<h2><b>0.5</b> - Control System</h2>)
+        0.1.3 ----> 0.5
+        0.2.3 ----> 0.5
+        0.3.3 ----> 0.5
     
     %% 0.6 - Documentation
     0 --> 0.6(<h2><b>0.6</b> - Documentation</h2>)
