@@ -7,43 +7,45 @@
 graph LR
     0[<h1>Decaligo Consilideon Project 0 WBS: Projectile Motion</h1>] --> 0.0(<h2><b>0.0</b> - Initiation</h2>)
     0.0 --> 0.0.0(Theory Introduction)
-    0.0 ---> 0.0.1([<b>0.0.1</b> - Draft Abstract])
+    0.0 ---> 0.0.1([<b>0.0.1</b> - Draft Initiation Abstract])
     0.0 --> 0.0.2([<b>0.0.2</b> - Define Systems & Properties])
     style 0.0.1 fill:#C2FFF0, color:#000000
     style 0.0.2 fill:#C2FFF0, color:#000000
 
-    %% Theory Introduction
+    %% 0.0.0 - Theory Introduction
     0.0.0 --> 0.0.0a([<b>0.0.0a</b> - Problem Statement])
     0.0.0 ----> 0.0.0d([<b>0.0.0d</b> - Ini. Trial 2])
     0.0.0 --> 0.0.0b([<b>0.0.0b</b> - Ini. Trial 0])
-    0.1.0 ---> 0.0.0c
-    0.0.0 --> 0.0.0c([<b>0.0.0c</b> - Ini. Trial 1])
-    0.0.0b --> 0.0.0c
+    %%0.0.0 --> 0.0.0c([<b>0.0.0c</b> - Ini. Trial 1])
+    0.0.0b --> 0.0.0c([<b>0.0.0c</b> - Ini. Trial 1])
     0.0.0c --> 0.0.0d
     style 0.0.0a fill:#C2FFF0, color:#000000
     style 0.0.0b fill:#C2FFF0, color:#000000
     style 0.0.0c fill:#FFD9BE, color:#000000
     style 0.0.0d fill:#FFD9BE, color:#000000
 
-    %% Trajectory Mapping
+    %% 0.1 - Trajectory Mapping
     0 --> 0.1(<h2><b>0.1</b> - Trajectory Mapping</h>)
-    0.1 --> 0.1.0(Complete Ini. Trial 1)
-    0.1 --> 0.1.1(Review Lift & Drag)
+    %%0.0 --> 0.0.0c
+    %%0(Complete Ini. Trial 1)
+    0.1 ---> 0.1.1{{Review Lift & Drag}}
     0.1 ---> 0.1.2(Informal Analysis)
-    0.1 ----> 0.1.3(Formal Analysis)
-    style 0.1.0 fill:#FFD9BE, color:#000000
+    0.1 -------> 0.1.3(Formal Analysis)
+    style 0.1.1 fill:#C2FFF0, color:#000000
     
-    %% Projectile Body
+    %% 0.2 - Projectile Body
     0 --> 0.2(<h2><b>0.2</b> - Projectile Body Design</h2>)
-    0.2 --> 0.2.0(Review Fluid Mechanics)
-    0.2 --> 0.2.1(Review Aerodynamic Bodies)
+    0.2 --> 0.2.0{{<b>0.2.0</b> - Review Fluid Mechanics}}
+    0.2 --> 0.2.1{{<b>0.2.1</b> - Review Aerodynamic Bodies}}
     0.2 ---> 0.2.2(Informal Analysis)
     0.2 -----> 0.2.3(Formal Analysis)
+    style 0.2.0 fill:#C2FFF0, color:#000000
+    style 0.2.1 fill:#C2FFF0, color:#000000
     
-    %% Launcher Apparatus
+    %% 0.3 - Launcher Apparatus
     0 --> 0.3(<h2><b>0.3</b> - Launcher Design</h>)
-    0.3 --> 0.3.0a(<b>0.3.0a</b> - Review Work-Energy)
-    0.3 --> 0.3.0b(<b>0.3.0b</b> - Review Impulse-Momentum)
+    0.3 --> 0.3.0a{{<b>0.3.0a</b> - Review Work-Energy}}
+    0.3 ---> 0.3.0b{{<b>0.3.0b</b> - Review Impulse-Momentum}}
     0.3 --> 0.3.1(Review Launch Actuators)
         0.3.1 --> 0.3.1a([<b>0.3.1a</b> - Thrust Plate])
             0.3.1a --> 0.3.1a.0{{Force/Area}}
@@ -59,7 +61,7 @@ graph LR
     0.3 ---> 0.3.2(Informal Analysis)
     0.3 -----> 0.3.3(Formal Analysis)
     0.3.0a --> 0.0.0d
-    style 0.3.0a fill:#FFD9BE, color:#000000
+    style 0.3.0a fill:#C2FFF0, color:#000000
     style 0.3.0b fill:#FFD9BE, color:#000000
     style 0.3.1a fill:#FFD9BE, color:#000000
     style 0.3.1b fill:#FFD9BE, color:#000000
@@ -69,25 +71,35 @@ graph LR
     style 0.3.1f fill:#FFD9BE, color:#000000
     style 0.3.4 fill:#FFD9BE, color:#000000
     
-    %% CAD
+    %% T0 - Trial 0
+        0.0.2 ------> T0[<h3><b>T0</b> - Trial 0</h3>]
+        0.1.1 --> T0
+        0.0.0d --> T0
+        0.2.0 -----> T0
+        0.2.1 -----> T0
+    T0 --> T0.0([Simulate Sphere Aerodynamics])
+    T0 --> T0.1([Simulate launcher modules])
+    
+    %% 0.4 - CAD
     0 ----> 0.4(<h2><b>0.4</b> - CAD</h>)
     0.1.2 ----> 0.4
     0.2.2 ----> 0.4
     0.3.2 ----> 0.4
     
-    %% Control System
+    %% 0.5 - Control System
     0 -----> 0.5(<h2><b>0.5</b> - Control System</h2>)
     0.1.3 ----> 0.5
     0.2.3 ----> 0.5
     0.3.3 ----> 0.5
     
-    %% Documentation
+    %% 0.6 - Documentation
     0 --> 0.6(<h2><b>0.6</b> - Documentation</h2>)
     0.6 --> 0.6.0(Decaligo Consilideon)
         0.6.0 --> 0.6.0a([Project Proposal])
         0.6.0 --> 0.6.0b([Feasibility Study])
         0.6.0 --> 0.6.0c([Requirement Specifications])
         0.6.0 --> 0.6.0d([Literature Review])
+        0.6.0 ---> 0.6.0z[Informal Analysis]
     0.6 --> 0.6.1(Repository)
         0.6.1 --> 0.6.1a([Create repository])
         0.6.1 --> 0.6.1b([Upload WBS])
@@ -95,8 +107,8 @@ graph LR
     0.6 -----> 0.6.2(Formal Analysis)
     0.6 ----> 0.6.3(Project Report)
     
-    %% Prototype
+    %% 0.7 - Prototype
     0 -----> 0.7(<h2><b>0.7</b> - Prototype</h2>)
     
-    %% Presentation
+    %% 0.8 - Presentation
     0 ---------> 0.8(<h2><b>0.8</b> - Presentation</h2>)
