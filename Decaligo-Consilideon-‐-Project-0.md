@@ -5,7 +5,7 @@
 
 ```mermaid
 config:
-  look: neo
+  look: classic
   theme: dark
 graph LR
     0[<h1>Decaligo Consilideon Project 0 WBS: Projectile Motion</h1>] --> 0.0(<h2><b>0.0</b> - Initiation</h2>)
