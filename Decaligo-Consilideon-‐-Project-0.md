@@ -1,14 +1,41 @@
-# <u>Decaligo Consilideon:</u> Project 0
+# <u>Decaligo Consilideon:</u> Project 0 *Initiation*
+
 ## Modeling Projectile Motion
-<p> Welcome to the first project of the <strong>"Decaligo Consilideon" engineering journal:</strong> a technical informal database for the "Dark Science" guild.
-</p>
+
+Welcome to the first project of the *"Decaligo Consilideon" engineering journal:* a technical informal database for the "Dark Science" guild.
+
+* * *
+
+### Problem Statement:
+
+The purpose of this project is to establish a trajectory modeling algorithm for atmospheric projectile motion. Doing so will provide solutions for various personal, guild, and 3rd party projects that need terminal based projectile motion modeling.
+
+### Objectives:
+
+- [ ] Analyze an introductory model
+- [ ] Design & analyze various launcher designs
+- [ ] Design & analyze various projectile body shapes
+- [ ] Design & simulate a working prototype
+- [ ] Construct & test a physical prototype
+
+### Motivation:
+
+Comprehension of this series of experiments, their setup processes, and the theory behind them serves as an excellent segway for understanding the engineering, physics, and mathematics for mechatronic invention and design. This is meant to act as an introduction for converging the science of multiple branches of physics.
+
+### Methodology:
+
+1.  Theoretical analysis done on paper employing mathematics, hand sketches, and scientific principles.
+2.  Theoretical research & feasibility analysis confirmed via literature review.
+3.  Program & simulate via GNU Octave.
+4.  Define systems & properties, then create WBS (work breakdown structure).
+5.  Reiterate <u>steps 1-4</u> for each subsystem/module.
+6.  Model & test everything in CAD, 3D printing pretotypes as needed.
+7.  Risk analysis & test plan.
+8.  Prototype.
+9.  Finalize formal documentation.
+10.  Presentation.
 
 ```mermaid
----
-config:
-  look: classic
-  theme: dark
----
 graph LR
     0[<h1>Decaligo Consilideon Project 0 WBS: Projectile Motion</h1>] --> 0.0(<h2><b>0.0</b> - Initiation</h2>)
     0.0 --> 0.0.0(Theory Introduction)
@@ -71,7 +98,7 @@ graph LR
     0.3 -----> 0.3.3[<b>0.3.3</b> - Formal Analysis for Launcher]
     0.3.0a --> 0.0.0d
     style 0.3.0a fill:#C2FFF0, color:#000000
-    style 0.3.0b fill:#FFD9BE, color:#000000
+    style 0.3.0b fill:#C2FFF0, color:#000000
     style 0.3.1a fill:#FFD9BE, color:#000000
     style 0.3.1b fill:#FFD9BE, color:#000000
     style 0.3.1c fill:#FFD9BE, color:#000000
@@ -114,8 +141,9 @@ graph LR
     0.6 --> 0.6.0[(Decaligo Consilideon)]
         0.6.0 --> 0.6.0a([Project Proposal])
             0.6.0a --> 0.6.0a.0[[<b>0.0</b> - Ini.]]
-        0.6.0 --> 0.6.0b([Feasibility Study])
+        0.6.0 ---> 0.6.0b([Feasibility Study])
         0.6.0 --> 0.6.0c([Requirement Specifications])
+            0.6.0c --> 0.6.0a.0[[<b>0.0</b> - Ini.]]
         0.6.0 --> 0.6.0d([Literature Review])
         0.6.0 ---> 0.6.0z[[Informal Analysis]]
     0.6 --> 0.6.1(Repository)
@@ -126,6 +154,8 @@ graph LR
             0.6.1c --> 0.6.1c.0[(Trello)]
         0.6.1 -->0.6.1d([CAD Directory])
             0.6.1d -->0.6.1d.0[(<b>0.6.1d.0</b> - Options?)]
+        0.6.1 --> 0.6.1e[[<b>0.6.1e</b> - Backup System]]
+        0.6.1 -------> 0.6.1f[[<b>0.6.1f</b> - Version Control]]
     0.6 ------> 0.6.2[[Formal Analysis]]
     0.6 ----> 0.6.3[(<h3>PDF Project Report</h3>)]
     style 0.6.1d.0 fill:#FFD9BE, color:#000000
@@ -135,3 +165,4 @@ graph LR
     
     %% 0.8 - Presentation
     0 ----------> 0.8(<h2><b>0.8</b> - Presentation</h2>)
+```
