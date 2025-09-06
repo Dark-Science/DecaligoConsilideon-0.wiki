@@ -34,30 +34,33 @@ Comprehension of this series of experiments, their setup processes, and the theo
 8.  Prototype.
 9.  Finalize formal documentation.
 10. Presentation.
+
 ```mermaid
 graph TB
-	subgraph Phase 1: Theory & Design
-		0[[<b>0</b> - Initiate Project]]
-		0 --> 1[<b>1</b> - Informal Analysis]
-		1 --> 2(<b>2</b> - Feasibility & Literature Review)
-			2 --> 3(<b>3</b> - GNU Octave)
-			2 --> 4(<b>4</b> - Define Specifications)
-	end
-	subgraph Phase 2: Virtual Testing & Development
-		3 --> 5
-		4 --> 5
-		5(<b>5</b> - <u>Reiterate</u> for each system) --> 1
-		5 <--> 6[<b>6</b> - CAD]
-		6 --> 7[<b>7</b> - Risk Analysis & Test Plan]
-	end
-	subgraph Phase 3: Prototyping & Documentation
-		7 --> 8[<b>8</b> - Prototype]
-		2 --> 9[<b>9</b> - Formal Analysis]
-		8 --> 10[<b>10</b> - Presentation]
-		9 --> 10
-	end
+    subgraph Phase 1: Theory & Design
+        0[[<b>0</b> - Initiate Project]]
+        0 --> 1[<b>1</b> - Informal Analysis]
+        1 --> 2(<b>2</b> - Feasibility & Literature Review)
+            2 --> 3(<b>3</b> - GNU Octave)
+            2 --> 4(<b>4</b> - Define Specifications)
+    end
+    subgraph Phase 2: Virtual Testing & Development
+        3 --> 5
+        4 --> 5
+        5(<b>5</b> - <u>Reiterate</u> for each system) --> 1
+        5 <--> 6[<b>6</b> - CAD]
+        6 --> 7[<b>7</b> - Risk Analysis & Test Plan]
+    end
+    subgraph Phase 3: Prototyping & Documentation
+        7 --> 8[<b>8</b> - Prototype]
+        2 --> 9[<b>9</b> - Formal Analysis]
+        8 --> 10[<b>10</b> - Presentation]
+        9 --> 10
+    end
 ```
-The above flowchart serves as the base template for the ever-evolving procedure visualized as the <i>work breakdown structure (WBS)</i> for the project. The WBS, depicted below, is updated as the project progresses up until completion. With each update, new action items may be added to the project backlog on its respective Kanban board.
+
+The above flowchart serves as the base template for the ever-evolving procedure visualized as the *work breakdown structure (WBS)* for the project. The WBS, depicted below, is updated as the project progresses up until completion. With each update, new action items may be added to the project backlog on its respective Kanban board.
+
 &nbsp;
 
 # Project WBS
@@ -73,11 +76,10 @@ graph LR
 
     %% 0.0.0 - Theory Introduction
     0.0.0 --> 0.0.0a([<b>0.0.0a</b> - Problem Statement])
-    0.0.0 ----> 0.0.0d([<b>0.0.0d</b> - Ini. Trial 2])
     0.0.0 --> 0.0.0b([<b>0.0.0b</b> - Ini. Trial 0])
     %%0.0.0 --> 0.0.0c([<b>0.0.0c</b> - Ini. Trial 1])
     0.0.0b --> 0.0.0c([<b>0.0.0c</b> - Ini. Trial 1])
-    0.0.0c --> 0.0.0d
+    0.0.0c --> 0.0.0d([<b>0.0.0d</b> - Ini. Trial 2])
     style 0.0.0a fill:#C2FFF0, color:#000000
     style 0.0.0b fill:#C2FFF0, color:#000000
     style 0.0.0c fill:#FFD9BE, color:#000000
@@ -193,3 +195,57 @@ graph LR
     %% 0.8 - Presentation
     0 ----------> 0.8(<h2><b>0.8</b> - Presentation</h2>)
 ```
+
+&nbsp;
+
+# Governing Concepts
+
+## Dynamics
+
+- Prerequisites: algebra, trigonometry, and calculus
+- Newton's Laws
+- Kinematics: *describe <u>how</u> objects move*
+- Kinetics: *describe <u>why</u> objects move*
+
+### Equations:
+
+- $\vec{F} = m\vec{a}$
+- $F = \sqrt{F_x^2+F_y^2+F_z^2}$
+- $a_x = \ddot{x} = \frac{dv_x}{dt}$
+- $v_x = \dot{x} = \frac{dx}{dt}$
+
+&nbsp;
+
+## Work-Energy Principle
+
+- Conservative vs Nonconservative systems
+
+### Equations:
+
+- $W = \int_{r_1}^{r_2}\vec{F}\cdot\,d\vec{r}$
+- $E = K + U$
+- $K = \frac{1}{2}mv^2$
+- $U_g = mgy$
+- $P = \frac{\,dE}{\,dt} = \frac{\,dW}{\,dt} = \vec{F}\cdot\vec{v}$
+
+&nbsp;
+
+## Impulse-Momentum Principle
+
+- Impulse is the change in momentum
+
+### Equations:
+
+- $\vec{I} = \Delta\vec{p} = \vec{F}\cdot\,dt$
+
+## Air Resistance
+
+- Drag opposes motion
+- Lift opposes gravity
+
+### Equations:
+
+- $F_D = \frac{1}{2}\rho v^2 A_{front} C_D$
+- $F_L = \frac{1}{2}\rho v^2 A_{wing} C_D$
+
+⚙️
