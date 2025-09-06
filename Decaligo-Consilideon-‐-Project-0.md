@@ -222,11 +222,11 @@ graph LR
 
 ### Equations:
 
-- $W = \int_{r_1}^{r_2}\vec{F}\cdot\,d\vec{r}$
+- $W = \int_{r_1}^{r_2}\vec{F}\cdot d\vec{r}$
 - $E = K + U$
 - $K = \frac{1}{2}mv^2$
 - $U_g = mgy$
-- $P = \frac{\,dE}{\,dt} = \frac{\,dW}{\,dt} = \vec{F}\cdot\vec{v}$
+- $P = \frac{dE}{dt} = \frac{dW}{dt} = \vec{F}\cdot\vec{v}$
 
 &nbsp;
 
