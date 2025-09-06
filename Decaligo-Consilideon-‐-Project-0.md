@@ -248,4 +248,4 @@ graph LR
 - $F_D = \frac{1}{2}\rho v^2 A_{front} C_D$
 - $F_L = \frac{1}{2}\rho v^2 A_{wing} C_D$
 
-⚙️
+&nbsp;
