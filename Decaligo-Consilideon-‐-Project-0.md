@@ -1,5 +1,4 @@
-# <strong>Decaligo Consilideon:</strong> 
-# Project 0 *Initiation*
+# <strong>Decaligo Consilideon:</strong> Project 0 *Initiation*
 
 ## Modeling Projectile Motion
 
