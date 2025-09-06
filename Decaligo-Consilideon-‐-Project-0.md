@@ -1,4 +1,4 @@
-# <strong>Decaligo Consilideon:</strong> Project 0 *Initiation*
+# **Decaligo Consilideon:** Project 0 *Initiation*
 
 ## Modeling Projectile Motion
 
@@ -33,7 +33,34 @@ Comprehension of this series of experiments, their setup processes, and the theo
 7.  Risk analysis & test plan.
 8.  Prototype.
 9.  Finalize formal documentation.
-10.  Presentation.
+10. Presentation.
+```mermaid
+graph TB
+	subgraph Phase 1: Theory & Design
+		0[[<b>0</b> - Initiate Project]]
+		0 --> 1[<b>1</b> - Informal Analysis]
+		1 --> 2(<b>2</b> - Feasibility & Literature Review)
+			2 --> 3(<b>3</b> - GNU Octave)
+			2 --> 4(<b>4</b> - Define Specifications)
+	end
+	subgraph Phase 2: Virtual Testing & Development
+		3 --> 5
+		4 --> 5
+		5(<b>5</b> - <u>Reiterate</u> for each system) --> 1
+		5 <--> 6[<b>6</b> - CAD]
+		6 --> 7[<b>7</b> - Risk Analysis & Test Plan]
+	end
+	subgraph Phase 3: Prototyping & Documentation
+		7 --> 8[<b>8</b> - Prototype]
+		2 --> 9[<b>9</b> - Formal Analysis]
+		8 --> 10[<b>10</b> - Presentation]
+		9 --> 10
+	end
+```
+The above flowchart serves as the base template for the ever-evolving procedure visualized as the <i>work breakdown structure (WBS)</i> for the project. The WBS, depicted below, is updated as the project progresses up until completion. With each update, new action items may be added to the project backlog on its respective Kanban board.
+&nbsp;
+
+# Project WBS
 
 ```mermaid
 graph LR
