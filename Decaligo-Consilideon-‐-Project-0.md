@@ -59,7 +59,7 @@ graph TB
     end
 ```
 
-The above flowchart serves as the base template for the ever-evolving procedure visualized as the *work breakdown structure (WBS)* for the project. The WBS, depicted below, is updated as the project progresses up until completion. With each update, new action items may be added to the project backlog on its respective Kanban board.
+The above flowchart, derived from the methodology, serves as the base template for the ever-evolving procedure visualized as the *work breakdown structure (WBS)* for the project. The WBS, depicted below, is updated as the project progresses up until completion. With each update, new action items may be added to the project backlog on its respective Kanban board.
 
 &nbsp;
 
@@ -103,7 +103,7 @@ graph LR
     0.2 ---> 0.2.2[<b>0.2.2</b> - Informal Analysis for Lift, Drag, & Friction]
     0.2 -------> 0.2.3[<b>0.2.3</b> - Formal Analysis for Lift, Drag, & Friction]
     style 0.2.0 fill:#FFD9BE, color:#000000
-    style 0.2.1 fill:#FFD9BE, color:#000000
+    style 0.2.1 fill:#C2FFF0, color:#000000
     style 0.2.2 fill:#FFD9BE, color:#000000
     style 0.2.3 fill:#FFD9BE, color:#000000
     
@@ -246,6 +246,6 @@ graph LR
 ### Equations:
 
 - $F_D = \frac{1}{2}\rho v^2 A_{front} C_D$
-- $F_L = \frac{1}{2}\rho v^2 A_{wing} C_D$
+- $F_L = \frac{1}{2}\rho v^2 A_{wing} C_L$
 
 &nbsp;
