@@ -102,7 +102,7 @@ graph LR
     0.2 --> 0.2.1{{<b>0.2.1</b> - Review Aerodynamic Bodies}}
     0.2 ---> 0.2.2[<b>0.2.2</b> - Informal Analysis for Lift, Drag, & Friction]
     0.2 -------> 0.2.3[<b>0.2.3</b> - Formal Analysis for Lift, Drag, & Friction]
-    style 0.2.0 fill:#FFD9BE, color:#000000
+    style 0.2.0 fill:#C2FFF0, color:#000000
     style 0.2.1 fill:#C2FFF0, color:#000000
     style 0.2.2 fill:#FFD9BE, color:#000000
     style 0.2.3 fill:#FFD9BE, color:#000000
@@ -187,6 +187,10 @@ graph LR
         0.6.1 -------> 0.6.1f[[<b>0.6.1f</b> - Version Control]]
     0.6 ------> 0.6.2[[Formal Analysis]]
     0.6 ----> 0.6.3[(<h3>PDF Project Report</h3>)]
+    style 0.6.0a fill:#C2FFF0, color:#000000
+    style 0.6.0b fill:#C2FFF0, color:#000000
+    style 0.6.0c fill:#C2FFF0, color:#000000
+    style 0.6.0d fill:#C2FFF0, color:#000000
     style 0.6.1d.0 fill:#FFD9BE, color:#000000
     
     %% 0.7 - Prototype
@@ -245,7 +249,7 @@ graph LR
 
 ### Equations:
 
-- $F_D = \frac{1}{2}\rho v^2 A_{front} C_D$
-- $F_L = \frac{1}{2}\rho v^2 A_{wing} C_L$
+- $F_D = \frac{1}{2}\rho_{\infty} v_{\infty}^2 A_{front} C_D$
+- $F_L = \frac{1}{2}\rho_{\infty} v_{\infty}^2 A_{wing} C_L$
 
 &nbsp;
