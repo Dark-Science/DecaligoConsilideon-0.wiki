@@ -207,7 +207,7 @@ graph LR
 ## Dynamics
 
 - Prerequisites: algebra, trigonometry, and calculus
-- Newton's Laws
+- Newton's Laws (Lagrangian perspective)
 - Kinematics: *describe <u>how</u> objects move*
 - Kinetics: *describe <u>why</u> objects move*
 
@@ -242,15 +242,30 @@ graph LR
 
 - $\vec{I} = \Delta\vec{p} = \vec{F}\cdot\,dt$
 
+&nbsp;
+
 ## Air Resistance
 
 - Drag opposes motion
 - Horizontal lift opposes gravity
+- Originally derived from fluid mechanics
 
 ### Equations:
 
 - $F_D = \frac{1}{2}\rho_{\infty} v_{\infty}^2 A_{front} C_D$
 - $F_L = \frac{1}{2}\rho_{\infty} v_{\infty}^2 A_{wing} C_L$
-- $\rho_\infty = \frac{PM}{RT}$
+
+&nbsp;
+
+## Fluid Mechanics
+
+- Prerequisite: introductory thermodynamics
+- Ideal gas law
+- Control volume analysis (Eulerian perspective)
+- Reynold's Transport Theorem
+
+### Equations:
+
+- $\rho = \frac{PM}{RT}$
 
 &nbsp;
