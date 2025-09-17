@@ -104,7 +104,7 @@ graph LR
     0.2 -------> 0.2.3[<b>0.2.3</b> - Formal Analysis for Lift, Drag, & Friction]
     style 0.2.0 fill:#C2FFF0, color:#000000
     style 0.2.1 fill:#C2FFF0, color:#000000
-    style 0.2.2 fill:#FFD9BE, color:#000000
+    style 0.2.2 fill:#FFD60A, color:#000000
     style 0.2.3 fill:#FFD9BE, color:#000000
     
     %% 0.3 - Launcher Apparatus
@@ -245,11 +245,12 @@ graph LR
 ## Air Resistance
 
 - Drag opposes motion
-- Lift opposes gravity
+- Horizontal lift opposes gravity
 
 ### Equations:
 
 - $F_D = \frac{1}{2}\rho_{\infty} v_{\infty}^2 A_{front} C_D$
 - $F_L = \frac{1}{2}\rho_{\infty} v_{\infty}^2 A_{wing} C_L$
+- $\rho_\infty = \frac{PM}{RT}$
 
 &nbsp;
