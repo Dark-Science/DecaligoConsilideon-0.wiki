@@ -55,6 +55,7 @@ graph TB
         7 --> 8[<b>8</b> - Prototype]
         2 --> 9[<b>9</b> - Formal Analysis]
         8 --> 10[<b>10</b> - Presentation]
+        8 --> 6
         9 --> 10
     end
 ```
