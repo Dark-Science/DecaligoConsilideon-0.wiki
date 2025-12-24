@@ -1,0 +1,1 @@
+Working as the perfect working preliminary study for projectile motion, the transforming spinning top project we worked on for school serves as the best fit for prototype 0. The project report portraying the design ideas can be found in the "Prototype00" folder.
